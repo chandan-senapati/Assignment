@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .form-label {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            display:block;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.5;
+            color: #555;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+        function MyApp(){
+           return(
+            <div>
+                <title class="form-label">My First React App</title>
+                <p>This is my first React application. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo, pariatur itaque! Repellendus culpa labore cumque nam, voluptatem nulla, sed quos dolorum beatae laudantium repellat non porro. Distinctio quam sapiente non ullam illo eligendi, fugit molestias fuga, ratione quos excepturi autem odio. Deserunt, laudantium provident amet eveniet nobis in maxime quam!</p>
+                <button>Click Me</button>
+            </div>
+        )
+        }
+        
+        function fncall(){
+            return(
+              <div>
+               {MyApp()} 
+               </div>
+            )
+        }
+         //ReactDOM
+      ReactDOM.render(fncall(), document.getElementById("root"));
+    </script>
+  </body>
+</html>

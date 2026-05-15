@@ -1,0 +1,125 @@
+<!doctype html>
+<html>
+  <head>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <link rel="stylesheet" href="./Style.css" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+
+      // Header Component
+      function Header() {
+        return (
+          <div>
+            <div className="nav">
+
+              <div className="col-1">
+                <h1>SmartBazaar</h1>
+              </div>
+
+              <div className="col-2">
+                <a href="/">Home</a>
+                <a href="/products">Products</a>
+                <a href="/profile">Profile</a>
+                <a href="/contact">Contact Us</a>
+                <a href="/admin">Admin</a>
+              </div>
+
+              <div className="col-3">
+                <button>Logout</button>
+              </div>
+
+            </div>
+          </div>
+        );
+      }
+
+      // Product Card
+      function Container(props) {
+        return (
+          <div className="card-container">
+            <img src={props.image} />
+            <h3>{props.title}</h3>
+          </div>
+        );
+      }
+
+      // All Cards
+      function CardContainer() {
+        return (
+          <div className="container">
+
+            <Container
+              image="https://m.media-amazon.com/images/I/71xb2xkN5qL._AC_UY218_.jpg"
+              title="Apple iPhone 15 Pro Max (256GB)"
+            />
+
+            <Container
+              image="https://m.media-amazon.com/images/I/61bK6PMOC3L._AC_UY218_.jpg"
+              title="Samsung Galaxy S24 Ultra"
+            />
+
+            <Container
+              image="https://m.media-amazon.com/images/I/71jG+e7roXL._AC_UY218_.jpg"
+              title="OnePlus 12 5G Smartphone"
+            />
+
+            <Container
+              image="https://m.media-amazon.com/images/I/61VuVU94RnL._AC_UY218_.jpg"
+              title="Sony WH-1000XM5 Wireless Headphones"
+            />
+
+            <Container
+              image="https://m.media-amazon.com/images/I/71TPda7cwUL._AC_UY218_.jpg"
+              title="Apple MacBook Air M3 Laptop"
+            />
+
+            <Container
+              image="https://m.media-amazon.com/images/I/61L5QgPvgqL._AC_UY218_.jpg"
+              title="Canon EOS R50 Mirrorless Camera"
+            />
+
+          </div>
+        );
+      }
+      function Footer() {
+    return (
+        <div className="footer">
+
+      <div className="footer-1">
+        <h2>SmartBazaar</h2>
+        <p>Your trusted online shopping partner.</p>
+      </div>
+
+
+      <div className="footer-2">
+        <h3>Contact</h3>
+        <p>Email: support@smartbazaar.com</p>
+        <p>Phone: +91 9040008117</p>
+      </div>
+
+    </div>
+      );
+    }
+      // Main App
+      function App() {
+        return (
+          <div>
+            <Header />
+            <CardContainer />
+            <Footer />
+          </div>
+        );
+      }
+
+      ReactDOM.render(<App />, document.getElementById("root"));
+
+    </script>
+  </body>
+</html>

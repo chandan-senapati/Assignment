@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      var div = React.createElement("div",{},[
+            React.createElement("h2", {
+                                style: {
+                                 fontSize: "48px",
+                                 color: "blue",
+                                 marginBottom: "20px",
+                                 textShadow: "2px 2px 10px rgba(0, 0, 0, 0.6)",
+                                 textAlign: "center"}
+                                 },
+                        "Welcome to ReactJS!"),
+            React.createElement("img",
+                {
+                    src: "https://www.mbloging.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fyynr1uml%2Fproduction%2Fd3f0ff2ab5398aaffb00fa0b3afcb238772f42e7-1024x576.jpg%3Fw%3D1024%26auto%3Dformat&w=3840&q=75",
+                    alt: "React Logo",
+                    style: {
+                         display: "block",
+                         margin: "20px auto",
+                         borderRadius: "15px",
+                         boxShadow: "0px 10px 25px rgba(0, 0, 0, 0.6)"
+                        }
+                }
+            ),
+         React.createElement("p",{
+            style: {
+                color: "#1e3a8a",
+                fontSize: "20px",
+                textAlign: "center",
+                 padding: "20px",
+                 backgroundColor: "#dbeafe",
+                 borderRadius: "15px",
+                 boxShadow: "0px 4px 12px rgba(59, 130, 246, 0.2)"
+                }
+         },
+          "React is a popular JavaScript library used for building user interfaces, especially single-page applications. It allows developers to create reusable UI components and efficiently update and render them based on changes in data. React uses a virtual DOM to optimize rendering performance, making it a powerful tool for building dynamic and interactive web applications."
+        )
+
+        ])
+      ReactDOM.render(div, document.getElementById("root"));
+    </script>
+   
+  </body>
+</html>
